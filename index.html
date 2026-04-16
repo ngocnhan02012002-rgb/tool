@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>MAX PRO APP</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h2>MAX PRO</h2>
+    <div>💰 <span id="balance">1000</span></div>
+</header>
+
+<div class="tabs">
+    <button onclick="showTab('home')">🏠</button>
+    <button onclick="showTab('history')">📊</button>
+</div>
+
+<!-- HOME -->
+<div id="home" class="tab active">
+
+<div class="live">👥 Online: <span id="online">0</span></div>
+
+<div class="games">
+    <div class="game hot" onclick="openModal('AZTEC')">
+        <img src="https://picsum.photos/300/200?1">
+        <div class="badge">HOT</div>
+    </div>
+
+    <div class="game new" onclick="openModal('THẦN TÀI')">
+        <img src="https://picsum.photos/300/200?2">
+        <div class="badge">NEW</div>
+    </div>
+</div>
+
+</div>
+
+<!-- HISTORY -->
+<div id="history" class="tab">
+    <h3>Lịch sử</h3>
+    <ul id="log"></ul>
+</div>
+
+<!-- MODAL -->
+<div id="modal" class="modal">
+<div class="box">
+<h3 id="gameName"></h3>
+<button onclick="startScan()">SCAN</button>
+<button onclick="closeModal()">ĐÓNG</button>
+
+<div class="progress">
+<div id="bar"></div>
+</div>
+
+<h4 id="result"></h4>
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
